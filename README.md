@@ -1,0 +1,1 @@
+I decided to go for a page dedicated to a fictional mini festival based all around Fallout: New Vegas, a game I just started playing recently that has really blown my mind away with how good it actually is (ignoring the bugs and some crashes)
